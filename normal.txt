@@ -1,0 +1,8 @@
+单个字母加数字，
+crunch 6 6 -t @%%%%% -o letter_num_6.txt
+crunch 8 8 -t ,%%%%%%% -o upper_letter_num_8.txt
+cat lower_mix.txt upper_mix.txt > letter_num_mix.txt
+
+纯数字
+crunch 8 8 0123456789 -o numeric_8digits.txt
+

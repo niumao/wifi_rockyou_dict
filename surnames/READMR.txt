@@ -1,0 +1,1 @@
+./generate_passwords.sh 8 4  # 生成总长度为8，数字部分至少4位的密码
